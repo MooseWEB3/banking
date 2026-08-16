@@ -17,7 +17,7 @@ function loadAccount() {
   const raw = localStorage.getItem(STORAGE_KEY);
   if (raw) return JSON.parse(raw);
   return {
-    owner: "W3TigerDog",
+    owner: "MooseWeb3",
     balance: 100,
     history: [],
   };
@@ -149,7 +149,7 @@ resetBtn.addEventListener("click", () => {
   const ok = confirm("Reset account to default? This will clear history.");
   if (!ok) return;
 
-  account = { owner: "TigerCat", balance: 100, history: [] };
+  account = { owner: "MooseWeb3", balance: 100, history: [] };
   saveAccount(account);
   render();
   setMsg("Account reset ✅");
